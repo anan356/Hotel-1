@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Reserve your escape at Lumina Retreat. Book your luxury villa, select dates, and let us curate an unforgettable experience in pristine wilderness." />
+  <title>Reserve Your Escape — Lumina Retreat</title>
+  <link rel="stylesheet" href="global-style.css" />
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="navbar scrolled" id="main-nav" style="background: rgba(26,46,26,0.85); backdrop-filter: blur(18px);">
+    <a href="index.html" class="nav-logo">LUMIN<span>A</span></a>
+    <div class="nav-links" id="nav-links">
+      <a href="experience.html">The Experience</a>
+      <a href="villas.html">Villas</a>
+      <a href="experience.html#dining">Dining</a>
+      <a href="book.html" class="nav-reserve-btn">Reserve</a>
+    </div>
+    <button class="nav-hamburger" id="nav-hamburger" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ========== BOOKING PAGE ========== -->
+  <main style="padding-top: var(--nav-height);">
+
+    <div class="book-container">
+      <header class="book-header reveal-up">
+        <p class="section-label">Reservations</p>
+        <h1>Confirm Your Escape</h1>
+        <div class="gold-divider gold-divider-center"></div>
+        <p>
+          Complete the form below, and our concierge team will personally confirm your
+          reservation within 24 hours. Every detail is attended to — from the thread
+          count of your linens to the temperature of your welcome champagne.
+        </p>
+      </header>
+
+      <form class="book-form reveal-up" id="booking-form" onsubmit="handleBookingSubmit(event)">
+
+        <!-- Check-in -->
+        <div class="form-group">
+          <input type="date" id="book-checkin" name="checkin" placeholder=" " required />
+          <label for="book-checkin">Check-in Date</label>
+        </div>
+
+        <!-- Check-out -->
+        <div class="form-group">
+          <input type="date" id="book-checkout" name="checkout" placeholder=" " required />
+          <label for="book-checkout">Check-out Date</label>
+        </div>
+
+        <!-- Full Name -->
+        <div class="form-group">
+          <input type="text" id="book-name" name="name" placeholder=" " required autocomplete="name" />
+          <label for="book-name">Full Name</label>
+        </div>
+
+        <!-- Email -->
+        <div class="form-group">
+          <input type="email" id="book-email" name="email" placeholder=" " required autocomplete="email" />
+          <label for="book-email">Email Address</label>
+        </div>
+
+        <!-- Guests -->
+        <div class="form-group">
+          <select id="book-guests" name="guests" required>
+            <option value="" disabled hidden></option>
+            <option value="1">1 Guest</option>
+            <option value="2" selected>2 Guests</option>
+            <option value="3">3 Guests</option>
+            <option value="4">4 Guests</option>
+            <option value="5+">5+ Guests</option>
+          </select>
+          <label for="book-guests">Number of Guests</label>
+        </div>
+
+        <!-- Room Preference -->
+        <div class="form-group">
+          <select id="book-room" name="room" required>
+            <option value="" disabled hidden></option>
+            <option value="canopy">The Canopy Suite — $890/night</option>
+            <option value="cliffside">The Cliffside Villa — $1,250/night</option>
+            <option value="garden">The Garden Pavilion — $720/night</option>
+            <option value="lagoon">The Lagoon Bungalow — $1,480/night</option>
+            <option value="surprise">Surprise Me (Concierge's Choice)</option>
+          </select>
+          <label for="book-room">Room Preference</label>
+        </div>
+
+        <!-- Phone (optional) -->
+        <div class="form-group">
+          <input type="tel" id="book-phone" name="phone" placeholder=" " autocomplete="tel" />
+          <label for="book-phone">Phone (Optional)</label>
+        </div>
+
+        <!-- Occasion -->
+        <div class="form-group">
+          <select id="book-occasion" name="occasion">
+            <option value="" disabled selected hidden></option>
+            <option value="leisure">Leisure Getaway</option>
+            <option value="honeymoon">Honeymoon</option>
+            <option value="anniversary">Anniversary</option>
+            <option value="birthday">Birthday Celebration</option>
+            <option value="proposal">Proposal</option>
+            <option value="wellness">Wellness Retreat</option>
+            <option value="other">Other</option>
+          </select>
+          <label for="book-occasion">Occasion (Optional)</label>
+        </div>
+
+        <!-- Special Requests -->
+        <div class="form-group full-width">
+          <textarea id="book-requests" name="requests" rows="4" placeholder=" "></textarea>
+          <label for="book-requests">Special Requests & Preferences</label>
+        </div>
+
+        <!-- Submit -->
+        <button type="submit" class="submit-btn" id="submit-booking">
+          <span>Confirm Your Escape</span>
+        </button>
+      </form>
+
+      <!-- Success Message (hidden by default) -->
+      <div id="booking-success" style="display: none; text-align: center; padding: var(--sp-3xl) 0;">
+        <div style="width: 80px; height: 80px; border-radius: 50%; border: 2px solid var(--gold);
+                    display: flex; align-items: center; justify-content: center;
+                    margin: 0 auto var(--sp-lg); font-size: 2rem; color: var(--gold);
+                    animation: pulseGlow 2s infinite;">✓</div>
+        <h2 class="section-heading" style="margin-bottom: var(--sp-md);">Your Escape is Confirmed</h2>
+        <p style="color: var(--charcoal-light); max-width: 450px; margin: 0 auto var(--sp-lg); line-height: 1.8;">
+          Thank you for choosing Lumina Retreat. Our dedicated concierge team will
+          reach out within 24 hours to personalize every detail of your stay.
+          The extraordinary awaits.
+        </p>
+        <a href="index.html" class="btn-outline-gold">Return Home</a>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ========== TRUST / ASSURANCE STRIP ========== -->
+  <section class="section section-sand" style="text-align: center;">
+    <div class="section-narrow reveal-up">
+      <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: var(--sp-3xl);">
+        <div>
+          <div style="font-family: var(--font-display); font-size: 2rem; font-weight: 700; color: var(--gold);">100%</div>
+          <div style="font-size: 0.75rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--charcoal-light); margin-top: 0.3rem;">Flexible Cancellation</div>
+        </div>
+        <div>
+          <div style="font-family: var(--font-display); font-size: 2rem; font-weight: 700; color: var(--gold);">24/7</div>
+          <div style="font-size: 0.75rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--charcoal-light); margin-top: 0.3rem;">Concierge Support</div>
+        </div>
+        <div>
+          <div style="font-family: var(--font-display); font-size: 2rem; font-weight: 700; color: var(--gold);">Best</div>
+          <div style="font-size: 0.75rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--charcoal-light); margin-top: 0.3rem;">Rate Guarantee</div>
+        </div>
+        <div>
+          <div style="font-family: var(--font-display); font-size: 2rem; font-weight: 700; color: var(--gold);">Secure</div>
+          <div style="font-size: 0.75rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--charcoal-light); margin-top: 0.3rem;">SSL Encrypted</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" id="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="nav-logo">LUMIN<span>A</span></span>
+        <p>
+          An ultra-premium sanctuary nestled in pristine wilderness.
+          Where every sunrise brings a new invitation to indulge, explore, and transcend.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="experience.html">The Experience</a>
+        <a href="villas.html">Villas & Suites</a>
+        <a href="experience.html#dining">Dining</a>
+        <a href="book.html">Reservations</a>
+      </div>
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <a href="#">Pinterest</a>
+        <a href="#">Contact Us</a>
+      </div>
+      <div class="footer-col footer-newsletter">
+        <h4>Newsletter</h4>
+        <p>Receive exclusive offers, seasonal inspirations, and a first look at new experiences.</p>
+        <form class="newsletter-form" onsubmit="event.preventDefault();">
+          <input type="email" placeholder="Your email address" aria-label="Email for newsletter" />
+          <button type="submit">Join</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Lumina Retreat. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Careers</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="global-script.js"></script>
+  <script>
+    /* ---------- Booking Form Submission Handler ---------- */
+    function handleBookingSubmit(e) {
+      e.preventDefault();
+
+      var form    = document.getElementById('booking-form');
+      var success = document.getElementById('booking-success');
+      var btn     = document.getElementById('submit-booking');
+
+      /* Brief button animation */
+      btn.innerHTML = '<span>Securing Your Retreat…</span>';
+      btn.style.pointerEvents = 'none';
+      btn.style.opacity = '0.7';
+
+      setTimeout(function () {
+        form.style.transition   = 'opacity 0.5s ease, transform 0.5s ease';
+        form.style.opacity      = '0';
+        form.style.transform    = 'translateY(-20px)';
+
+        setTimeout(function () {
+          form.style.display    = 'none';
+          success.style.display = 'block';
+          success.style.opacity = '0';
+          success.style.transform = 'translateY(20px)';
+
+          requestAnimationFrame(function () {
+            success.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            success.style.opacity    = '1';
+            success.style.transform  = 'translateY(0)';
+          });
+        }, 500);
+      }, 1500);
+    }
+  </script>
+</body>
+</html>

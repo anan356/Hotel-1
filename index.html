@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Lumina Retreat — Where nature meets uncompromising luxury. An ultra-premium resort nestled in pristine wilderness, offering curated experiences, world-class dining, and sanctuaries of serenity." />
+  <title>Lumina Retreat — Luxury Resort & Wellness Sanctuary</title>
+  <link rel="stylesheet" href="global-style.css" />
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="navbar" id="main-nav">
+    <a href="index.html" class="nav-logo">LUMIN<span>A</span></a>
+    <div class="nav-links" id="nav-links">
+      <a href="experience.html">The Experience</a>
+      <a href="villas.html">Villas</a>
+      <a href="experience.html#dining">Dining</a>
+      <a href="book.html" class="nav-reserve-btn">Reserve</a>
+    </div>
+    <button class="nav-hamburger" id="nav-hamburger" aria-label="Toggle navigation">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- ========== HERO CANVAS ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg" style="background-image: url('https://picsum.photos/1920/1080?random=1');"></div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <p class="hero-tagline">An Invitation to the Extraordinary</p>
+      <h1 class="hero-title">Where Nature Meets<br /><em>Uncompromising Luxury</em></h1>
+      <p class="hero-subtitle">
+        Escape to a sanctuary where ancient forests embrace modern elegance.
+        Every moment at Lumina is curated to awaken the senses and restore the soul.
+      </p>
+
+      <!-- Glassmorphic Booking Bar -->
+      <div class="booking-bar" id="booking-bar">
+        <div class="booking-field">
+          <label for="checkin">Arrival</label>
+          <input type="date" id="checkin" name="checkin" />
+        </div>
+        <div class="booking-field">
+          <label for="checkout">Departure</label>
+          <input type="date" id="checkout" name="checkout" />
+        </div>
+        <div class="booking-field">
+          <label for="guests">Guests</label>
+          <select id="guests" name="guests">
+            <option value="1">1 Guest</option>
+            <option value="2" selected>2 Guests</option>
+            <option value="3">3 Guests</option>
+            <option value="4">4 Guests</option>
+            <option value="5+">5+ Guests</option>
+          </select>
+        </div>
+        <a href="book.html" class="booking-btn">Check Availability</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== THE VIBE SECTION ========== -->
+  <section class="section section-cream" id="vibe">
+    <div class="section-narrow">
+      <div class="vibe-section">
+
+        <!-- Left: Overlapping Images -->
+        <div class="vibe-images reveal-left">
+          <img
+            src="https://picsum.photos/700/600?random=2"
+            alt="Lumina Retreat exterior nestled in lush tropical foliage"
+            class="vibe-img-main"
+          />
+          <img
+            src="https://picsum.photos/500/450?random=3"
+            alt="Infinity pool overlooking the valley at golden hour"
+            class="vibe-img-accent"
+          />
+        </div>
+
+        <!-- Right: Philosophy Text -->
+        <div class="vibe-text reveal-right">
+          <p class="section-label">Our Philosophy</p>
+          <h2 class="section-heading">A Retreat Designed for<br />Those Who Seek More</h2>
+          <div class="gold-divider"></div>
+          <p>
+            Lumina Retreat was born from a singular vision: to craft a place where the raw
+            beauty of untouched wilderness converges with the meticulous art of five-star
+            hospitality. Every detail — from the hand-selected local stone in our spa
+            to the organic linens that grace your bed — has been chosen with an obsessive
+            commitment to excellence.
+          </p>
+          <p>
+            Here, the rhythm of your day is governed not by a clock, but by the whisper
+            of wind through the canopy, the amber glow of a setting sun over emerald hills,
+            and the gentle invitation to simply be. This is not a hotel. This is a
+            transformation.
+          </p>
+
+          <div class="vibe-stat-grid reveal-up">
+            <div class="vibe-stat">
+              <div class="vibe-stat-number">24</div>
+              <div class="vibe-stat-label">Private Villas</div>
+            </div>
+            <div class="vibe-stat">
+              <div class="vibe-stat-number">15</div>
+              <div class="vibe-stat-label">Acres of Wilderness</div>
+            </div>
+            <div class="vibe-stat">
+              <div class="vibe-stat-number">5★</div>
+              <div class="vibe-stat-label">Forbes Rating</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MIDWAY PARALLAX BAND ========== -->
+  <section
+    class="section parallax-bg"
+    style="background-image: url('https://picsum.photos/1920/800?random=10');
+           min-height: 350px;
+           display: flex;
+           align-items: center;
+           justify-content: center;
+           text-align: center;
+           position: relative;"
+  >
+    <div class="hero-overlay" style="position:absolute;inset:0;"></div>
+    <div style="position: relative; z-index: 3; max-width: 700px; padding: 0 2rem;" class="reveal-up">
+      <p class="section-label" style="color: var(--gold);">Curated Luxury</p>
+      <h2 class="section-heading" style="color: var(--white); margin-bottom: 1rem;">
+        Every Detail Tells a Story of Unmatched Elegance
+      </h2>
+      <p style="color: var(--white-60); font-size: 1.05rem; line-height: 1.8;">
+        From sunrise yoga on the cliffside deck to a midnight seven-course tasting menu under
+        a canopy of stars — at Lumina, every moment is an invitation to indulge in the
+        extraordinary.
+      </p>
+    </div>
+  </section>
+
+  <!-- ========== HORIZONTAL VILLA SHOWCASE ========== -->
+  <section class="horizontal-showcase section-cream" id="showcase">
+    <p class="section-label reveal-up">Featured Sanctuaries</p>
+    <h2 class="section-heading reveal-up" style="max-width: 600px;">
+      Handcrafted Villas, Unforgettable Vistas
+    </h2>
+
+    <div class="showcase-track">
+      <!-- Card 1 -->
+      <article class="showcase-card">
+        <img src="https://picsum.photos/600/750?random=4" alt="The Canopy Suite — treehouse-inspired luxury villa" />
+        <div class="showcase-card-overlay">
+          <h3>The Canopy Suite</h3>
+          <p>Elevated among ancient treetops with floor-to-ceiling panoramic glass.</p>
+          <div class="price">$890 <span>/ night</span></div>
+        </div>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="showcase-card">
+        <img src="https://picsum.photos/600/750?random=5" alt="The Cliffside Villa — dramatic ocean-facing retreat" />
+        <div class="showcase-card-overlay">
+          <h3>The Cliffside Villa</h3>
+          <p>Perched above the coast, where crashing waves become your evening symphony.</p>
+          <div class="price">$1,250 <span>/ night</span></div>
+        </div>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="showcase-card">
+        <img src="https://picsum.photos/600/750?random=6" alt="The Garden Pavilion — serene zen retreat surrounded by botanical gardens" />
+        <div class="showcase-card-overlay">
+          <h3>The Garden Pavilion</h3>
+          <p>A zen retreat wrapped in flowering botanicals and the scent of jasmine.</p>
+          <div class="price">$720 <span>/ night</span></div>
+        </div>
+      </article>
+
+      <!-- Card 4 (bonus scroll) -->
+      <article class="showcase-card">
+        <img src="https://picsum.photos/600/750?random=7" alt="The Lagoon Bungalow — overwater luxury with private plunge pool" />
+        <div class="showcase-card-overlay">
+          <h3>The Lagoon Bungalow</h3>
+          <p>Step directly into turquoise waters from your private overwater deck.</p>
+          <div class="price">$1,480 <span>/ night</span></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ========== EXPERIENCE PREVIEW ========== -->
+  <section class="section section-dark" id="experience-preview">
+    <div class="section-narrow" style="text-align: center;">
+      <p class="section-label reveal-up">The Lumina Experience</p>
+      <h2 class="section-heading reveal-up" style="max-width: 650px; margin: 0 auto var(--sp-lg);">
+        More Than a Stay — A Way of Living
+      </h2>
+      <p class="section-subtext reveal-up" style="margin: 0 auto var(--sp-3xl); max-width: 600px;">
+        Whether you seek rejuvenation, adventure, or refined indulgence, our curated
+        collection of experiences ensures every guest discovers their own version of paradise.
+      </p>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: var(--sp-xl);"
+           class="reveal-stagger">
+        <!-- Experience 1 -->
+        <div style="text-align: center;">
+          <div style="width:70px; height:70px; margin: 0 auto var(--sp-md);
+                      border: 1.5px solid var(--gold); border-radius: 50%;
+                      display: flex; align-items: center; justify-content: center;
+                      font-size: 1.6rem; color: var(--gold);">✦</div>
+          <h4 style="font-size: 1.15rem; color: var(--cream); margin-bottom: 0.5rem;">
+            The Infinity Spa
+          </h4>
+          <p style="font-size: 0.9rem; color: var(--sand-pale); line-height: 1.7;">
+            Ancient healing rituals meet modern wellness science in our cliffside spa,
+            where every treatment begins with a curated botanical elixir.
+          </p>
+        </div>
+
+        <!-- Experience 2 -->
+        <div style="text-align: center;">
+          <div style="width:70px; height:70px; margin: 0 auto var(--sp-md);
+                      border: 1.5px solid var(--gold); border-radius: 50%;
+                      display: flex; align-items: center; justify-content: center;
+                      font-size: 1.6rem; color: var(--gold);">◆</div>
+          <h4 style="font-size: 1.15rem; color: var(--cream); margin-bottom: 0.5rem;">
+            Farm-to-Table Dining
+          </h4>
+          <p style="font-size: 0.9rem; color: var(--sand-pale); line-height: 1.7;">
+            Our Michelin-trained chefs transform organic, locally sourced ingredients
+            into edible art, served against breathtaking panoramic backdrops.
+          </p>
+        </div>
+
+        <!-- Experience 3 -->
+        <div style="text-align: center;">
+          <div style="width:70px; height:70px; margin: 0 auto var(--sp-md);
+                      border: 1.5px solid var(--gold); border-radius: 50%;
+                      display: flex; align-items: center; justify-content: center;
+                      font-size: 1.6rem; color: var(--gold);">◈</div>
+          <h4 style="font-size: 1.15rem; color: var(--cream); margin-bottom: 0.5rem;">
+            Guided Expeditions
+          </h4>
+          <p style="font-size: 0.9rem; color: var(--sand-pale); line-height: 1.7;">
+            From sunrise waterfall treks to midnight stargazing with an astrophysicist —
+            discover the untouched wonders that surround Lumina.
+          </p>
+        </div>
+      </div>
+
+      <a href="experience.html" class="btn-outline-gold reveal-up" style="margin-top: var(--sp-3xl); display: inline-block;">
+        Explore All Experiences
+      </a>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIAL / CTA BAND ========== -->
+  <section class="section section-sand" style="text-align: center;">
+    <div class="section-narrow reveal-up">
+      <p class="section-label">Guest Reflections</p>
+      <blockquote style="max-width: 700px; margin: 0 auto var(--sp-xl);">
+        <p style="font-family: var(--font-display); font-size: clamp(1.4rem, 2.5vw, 1.8rem);
+                  font-style: italic; color: var(--forest); line-height: 1.6;">
+          "Lumina didn't just exceed our expectations — it redefined them entirely.
+          We arrived as guests and left as devotees. There is no other place like this on Earth."
+        </p>
+      </blockquote>
+      <p style="font-size: 0.85rem; font-weight: 600; color: var(--charcoal); letter-spacing: 0.1em; text-transform: uppercase;">
+        — Isabella & Marcus Reinhardt, Zürich
+      </p>
+      <div class="gold-divider gold-divider-center" style="margin-top: var(--sp-xl);"></div>
+      <a href="book.html" class="btn-gold" style="margin-top: var(--sp-xl); display: inline-block;">
+        Begin Your Escape
+      </a>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" id="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="nav-logo">LUMIN<span>A</span></span>
+        <p>
+          An ultra-premium sanctuary nestled in pristine wilderness.
+          Where every sunrise brings a new invitation to indulge, explore, and transcend.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="experience.html">The Experience</a>
+        <a href="villas.html">Villas & Suites</a>
+        <a href="experience.html#dining">Dining</a>
+        <a href="book.html">Reservations</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <a href="#">Pinterest</a>
+        <a href="#">Contact Us</a>
+      </div>
+
+      <div class="footer-col footer-newsletter">
+        <h4>Newsletter</h4>
+        <p>Receive exclusive offers, seasonal inspirations, and a first look at new experiences.</p>
+        <form class="newsletter-form" onsubmit="event.preventDefault();">
+          <input type="email" placeholder="Your email address" aria-label="Email for newsletter" />
+          <button type="submit">Join</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Lumina Retreat. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Careers</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="global-script.js"></script>
+</body>
+</html>
